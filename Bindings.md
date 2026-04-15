@@ -1,5 +1,5 @@
 # Bindings
-Bindings are used to declair variables. There are 2 types of bindings in Frostcript
+Bindings are used to declare variables.
 
 ## Let
 Creates a immutable variable.
