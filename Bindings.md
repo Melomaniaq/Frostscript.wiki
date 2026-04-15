@@ -1,4 +1,3 @@
-# Bindings
 Bindings are used to declare variables.
 
 ## Let
