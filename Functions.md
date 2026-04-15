@@ -14,8 +14,21 @@ let add = fun x(num) y(num) -> x + y
 ```
 ## Function Calls
 To call a function you write the variable name followed by arguments separated by spaces
+```fs
+let result = add 2 3
+//value of result is 5 
 ```
-let add = fun x(num) y(num) -> x + y;
-add 2 3
+Note that any adjacent expressions will be treated as a call. if a call is not intended it can be interrupted with a semicolon.
+in practice this means most expressions will be followed by a semi colon
+```fs
+let number = 2;
+let results = add number 3
+//value of result is 5 
 ```
 ## Partial Application
+if a function is only passed some of it's arguments it will return a new function expecting the remaining arguments. This is referred to as currying and enables partial application
+```fs
+let add2 = add 3;
+let result = add2 3
+//value of result is 5 
+
