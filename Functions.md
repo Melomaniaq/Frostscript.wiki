@@ -18,8 +18,7 @@ To call a function you write the variable name followed by arguments separated b
 let result = add 2 3
 //value of result is 5 
 ```
-Note that any adjacent expressions will be treated as a call. if a call is not intended it can be interrupted with a semicolon.
-in practice this means most expressions will be followed by a semi colon
+Note that any adjacent expressions will be treated as a call. If a call is not intended, the expressions can be separated with a semicolon. In practice this means most expressions will be followed by a semi colon
 ```fs
 let number = 2;
 let results = add number 3
