@@ -1,4 +1,4 @@
-The order Of operations from lowest to highest precedence is:
+The order of operations from lowest to highest precedence is:
 - [Bindings](Bindings)
 - [Assignment](Bindings)
 - [Function](Functions)
