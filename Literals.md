@@ -1,4 +1,6 @@
 # Literal Types
-- string - a series of Unicode characters
-- number - all rational and irrational numbers
-- bool - true and false values
+| Type | Type Literal | Description |
+| ---- | ------------ | ----------- |
+| String | str | A series of Unicode characters | 
+| Number | num | All rational and irrational numbers |
+| Bool | bool | True and false values |
