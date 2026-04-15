@@ -18,7 +18,7 @@ var x = false
 x = true
  
 ```
-# Strongly Typed
+## Strongly Typed
 Frostscript variables are strongly typed, meaning they cannot be assigned a value of a different type
 ```cs
 var x = 2
@@ -29,7 +29,7 @@ x = 3
 //error
 x = "hello"
 ```
-# Shadowing
+## Shadowing
 
 However, frostscript does support variable shadowing
 ```fs
