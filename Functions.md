@@ -1,5 +1,5 @@
 ## Syntax
-a function is declared with the keyword fun followed by a parameter list consisting of a parameter and it's type and finally, a body
+a function is declared with the keyword fun followed by a parameter list consisting of a parameter and it's [type](Literals) and finally, a body
 
 ```fs
 fun parameterName(parameterType) parameterName(parameterType) -> body;
