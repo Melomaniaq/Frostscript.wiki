@@ -1,0 +1,20 @@
+The order Of operations from lowest to highest precedence is:
+- [Bindings](Bindings)
+- [Assignment](Bindings)
+- [Function](Functions)
+- [Function Calls](Functions#function-calls)
+- [Or](Binary-Operators)
+- [And](Binary-Operators)
+- [Inequality](Binary-Operators)
+- [Equality](Binary-Operators)
+- [Greater Than](Binary-Operators)
+- [Greater or Equal](Binary-Operators)
+- [Less Than](Binary-Operators)
+- [Less or Equal](Binary-Operators)
+- [Addition](Binary-Operators)
+- [Subtraction](Binary-Operators)
+- [Division](Binary-Operators)
+- [Multiplication](Binary-Operators)
+- Parentheses
+- Label
+- Literals
