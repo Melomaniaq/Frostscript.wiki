@@ -16,5 +16,5 @@ The order of operations from lowest to highest precedence is:
 - [Division](Binary-Operators)
 - [Multiplication](Binary-Operators)
 - Parentheses
-- Label
-- Literals
+- [Label](bindings)
+- [Literals](literals)
